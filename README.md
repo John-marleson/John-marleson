@@ -5,12 +5,11 @@
 Me chamo John Marleson, tenho 19 anos e sou natural do Ceara. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Uninta. Sou apaixonado por tecnologia e venho desenvolvendo minhas habilidades no desenvolvimento web junto da Digital College, onde estou cursando Desenvolvimento full stack JS.
 
 <p align="left">
-    <a href="www.linkedin.com/in/john-marleson"_blank">
-        <img 
-        src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
+    <a href="https://www.linkedin.com/in/john-marleson" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
     </a>
-    <a href = "mailto:johnmarleson67@gmail.com">
-        <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
+    <a href="mailto:johnmarleson67@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
     </a>
     <a href="https://github.com/John-marleson?tab=repositories&sort=stargazers">
         <img 
