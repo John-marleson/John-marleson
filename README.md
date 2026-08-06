@@ -5,6 +5,13 @@
 Me chamo John Marleson, tenho 19 anos e sou natural do Ceara. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Uninta. Sou apaixonado por tecnologia e venho desenvolvendo minhas habilidades no desenvolvimento web junto da Digital College, onde estou cursando Desenvolvimento full stack JS.
 
 <p align="left">
+    <a href="www.linkedin.com/in/john-marleson"_blank">
+        <img 
+        src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
+    </a>
+    <a href = "mailto:johnmarleson67@gmail.com">
+        <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
+    </a>
     <a href="https://github.com/John-marleson?tab=repositories&sort=stargazers">
         <img 
             alt="Total de estrelas" 
@@ -71,8 +78,36 @@ Me chamo John Marleson, tenho 19 anos e sou natural do Ceara. Atualmente, estou 
     title="nodejs" 
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg"
 />
+
+<img 
+    align="left" 
+    alt="expressjs"
+    title="expressjs" 
+    width="30px" 
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg"
+/>
+
+<img 
+    align="left" 
+    alt="sequelize"
+    title="sequelize" 
+    width="30px" 
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sequelize/sequelize-original.svg"
+/>
+
+<img 
+    align="left" 
+    alt="mysql"
+    title="mysql" 
+    width="30px" 
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+/>
+
 <img 
     align="left" 
     alt="Git" 
@@ -93,7 +128,7 @@ Me chamo John Marleson, tenho 19 anos e sou natural do Ceara. Atualmente, estou 
     alt="GitHub Stats" 
     height="200" 
     style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=John-marleson&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+    src="https://github-readme-stats.vercel.app/api?username=john-marleson&show_icons=true" 
   />
 
 <img 
