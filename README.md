@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-Me chamo John Marleson, tenho 19 anos e sou natural do Ceara. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Uninta. Sou apaixonado por tecnologia e venho desenvolvendo minhas habilidades no desenvolvimento web junto da Digital College, onde estou cursando Desenvolvimento full stack JS.
+Me chamo John Marleson, tenho 19 anos e sou natural do Ceara. Sou desenvolvedor Web Full Stack focado na criação de soluções eficientes, modernas e responsivas. Atualmente me dedico ao desenvolvimento de aplicações web completas, combinando boas práticas de código com foco na experiência do usuário.
 
 <p align="left">
     <a href="https://www.linkedin.com/in/john-marleson" target="_blank">
